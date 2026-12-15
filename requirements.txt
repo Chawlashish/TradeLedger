@@ -1,0 +1,19 @@
+# API server, validation and environment settings
+fastapi>=0.119,<1
+uvicorn>=0.37,<1
+pydantic>=2.12,<3
+pydantic-settings>=2.11,<3
+python-dotenv>=1.1,<2
+
+# PostgreSQL, ORM and migrations
+SQLAlchemy>=2.0.44,<2.1
+psycopg[binary]>=3.2.12,<4
+alembic>=1.17,<2
+
+# External API calls and FastAPI's test client
+httpx>=0.28,<1
+
+# Tests, linting and type checks
+pytest>=8.4,<10
+ruff>=0.14,<1
+mypy>=1.18,<2
